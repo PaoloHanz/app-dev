@@ -1,2 +1,3 @@
 # app-dev
 My first repository
+The Bear follows young high end chef Carmen "Carmy" Berzatto, who returns to his hometown of Chicago after the death of his brother to take over the family sandwich shop. The restaurant is struggling, and Carmy faces constant pressure from staff conflicts, financial issues, and his own grief. With the help of his cousin Richie, sous chef Sydney, and the kitchen crew, he tries to turn the small shop into a serious restaurant. The series focuses on leadership, family, trauma, and the stress of working in a fast paced kitchen. It combines drama and dark humor while showing the passion and chaos of restaurant life.
